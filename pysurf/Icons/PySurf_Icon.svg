@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="120" fill="#2196F3"/>
+  
+  <!-- Wave pattern -->
+  <path d="M 40 128 Q 70 100, 100 128 T 160 128 T 220 128" 
+        stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 40 148 Q 70 120, 100 148 T 160 148 T 220 148" 
+        stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+  
+  <!-- Letter P -->
+  <g transform="translate(128, 128)">
+    <text x="-35" y="20" font-family="Arial, sans-serif" font-size="80" font-weight="bold" fill="#FFFFFF">P</text>
+  </g>
+  
+  <!-- Surf board -->
+  <ellipse cx="180" cy="80" rx="30" ry="8" fill="#FFFFFF" opacity="0.8" transform="rotate(-30 180 80)"/>
+</svg>
